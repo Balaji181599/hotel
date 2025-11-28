@@ -124,6 +124,28 @@
   align-items: flex-start;
   flex-wrap: wrap;
 }
+.hotel-rating {
+  color: #ff9800;
+  font-weight: bold;
+  margin: 5px 0;
+}
+.best-offer-badge {
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 11px;
+  margin-left: 10px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  font-weight: bold;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.9; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+  100% { opacity: 0.9; transform: scale(1); }
+}
+
 
 .hotel-card.large {
   flex: 1;

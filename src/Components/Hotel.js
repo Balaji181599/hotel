@@ -14,7 +14,7 @@ const hotels = [
       "totalPrice": 90000,
       "amenities": ["Spa", "Lounge area", "Airport transfer", "Pool", "Free WiFi"],
       "image": "https://plus.unsplash.com/premium_photo-1682377521753-58d1fd9fa5ce?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bHV4dXJ5JTIwdmlsbGF8ZW58MHx8MHx8fDA%3D"
-      
+    
       },
       {
         "id": 2,
